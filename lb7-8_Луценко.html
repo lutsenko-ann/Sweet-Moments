@@ -1,0 +1,155 @@
+
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sweet Moments</title>
+    <link rel="stylesheet" href="lb7-8_Луценко.css">
+</head>
+<body>
+
+<div class="page">
+
+    <header class="header">
+        <div class="logo">sweet<span>moments</span></div>
+        <p class="subtitle">Маленька книга великих задоволень</p>
+        <h1>Світ домашніх десертів</h1>
+        <p class="description">
+            Улюблені рецепти, які хочеться готувати знову і знову
+        </p>
+    </header>
+
+    <!-- Фільтри -->
+    <input type="radio" name="category" id="all" checked>
+    <input type="radio" name="category" id="cakes">
+    <input type="radio" name="category" id="portions">
+    <input type="radio" name="category" id="chocolate">
+    <input type="radio" name="category" id="baking">
+
+    <main class="content">
+
+        <aside class="sidebar">
+
+            <div class="filter-section">
+                <h2>Категорії</h2>
+
+                <div class="filter-buttons">
+                    <label for="all">Усі десерти</label>
+                    <label for="cakes">Торти</label>
+                    <label for="portions">Порційні десерти</label>
+                    <label for="chocolate">Шоколадні</label>
+                    <label for="baking">Пироги та млинці</label>
+                </div>
+            </div>
+
+            <div class="filter-section calories-filter">
+                <h2>Калорійність</h2>
+                <p>Ккал на 100 г</p>
+
+                <div class="range-values">
+                    <span>100</span>
+                    <span>600</span>
+                </div>
+
+                <div class="range">
+                    <span class="range-dot first"></span>
+                    <span class="range-dot last"></span>
+                </div>
+
+            </div>
+
+        </aside>
+
+        <!-- Галерея -->
+        <section class="recipe-grid">
+
+            <article class="card portions">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQxQ5TkuNnLdpaItnNTUMWIzfJfTJ4Sbp8CWes65HhMIw&s=10" alt="Тірамісу">
+                <div class="card-content">
+                    <span class="category">Порційний десерт</span>
+                    <h3>Тірамісу</h3>
+                    <p>Ніжний крем, кава та легка гірчинка какао.</p>
+                </div>
+            </article>
+
+            <article class="card portions">
+                <img src="https://www.allrecipes.com/thmb/y-S61IJkYyCUjTMGYqkaoJGwBrY=/1500x0/filters:no_upscale():max_bytes(150000):strip_icc()/AR-228515-simple-creme-brulee-dessert-dmfs-4x3-821623e7a86548eeb89370ac23d5f251.jpg" alt="Крем-брюле">
+                <div class="card-content">
+                    <span class="category">Порційний десерт</span>
+                    <h3>Крем-брюле</h3>
+                    <p>Шовковистий ванільний крем із карамельною скоринкою.</p>
+                </div>
+            </article>
+
+            <article class="card cakes">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTTZJFl1mpRswGkjIp8lGC7Rj2O-9Q7dgbdZS4W5n3S4XSqejiWmqn6q_U&s=10" alt="Чізкейк">
+                <div class="card-content">
+                    <span class="category">Торт</span>
+                    <h3>Чізкейк</h3>
+                    <p>Ніжний сирний десерт із м'якою кремовою текстурою.</p>
+                </div>
+            </article>
+
+            <article class="card cakes">
+                <img src="https://gdb.rferl.org/594c680a-a616-4fe5-a673-ba34a8c5e81b_cx0_cy3_cw0_w408_r1_s.jpg" alt="Наполеон">
+                <div class="card-content">
+                    <span class="category">Торт</span>
+                    <h3>Наполеон</h3>
+                    <p>Тоненькі хрусткі коржі та багато ніжного крему.</p>
+                </div>
+            </article>
+
+            <article class="card baking">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTr7H9iYQuNuweU6EiSKYhBIXUZuzthrmsw-B7_ukLq2w&s=10" alt="Креп-сюзет">
+                <div class="card-content">
+                    <span class="category">Млинці</span>
+                    <h3>Креп-сюзет</h3>
+                    <p>Французькі млинці з ароматним апельсиновим соусом.</p>
+                </div>
+            </article>
+
+            <article class="card chocolate">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSwNSq_tW1D33ymXnuFs4xCUkV43tN7fq-mLTC5A6UjKw&s=10" alt="Брауні">
+                <div class="card-content">
+                    <span class="category">Шоколадний десерт</span>
+                    <h3>Брауні</h3>
+                    <p>Насичений шоколадний смак і волога серединка.</p>
+                </div>
+            </article>
+
+            <article class="card portions">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ1C_MybOUX73ee280vWkc1Y80aaQoEi2JfzWbioN3kGw&s=10" alt="Флан">
+                <div class="card-content">
+                    <span class="category">Порційний десерт</span>
+                    <h3>Флан</h3>
+                    <p>Ніжний молочний десерт із золотистою карамеллю.</p>
+                </div>
+            </article>
+
+            <article class="card cakes">
+                <img src="https://shuba.life/static/content/thumbs/1344x672/1/30/2rkszl---c2x1x50px50p-up--753bf29c967115e4d92978e441ed4301.jpg" alt="Медівник">
+                <div class="card-content">
+                    <span class="category">Торт</span>
+                    <h3>Медівник</h3>
+                    <p>Ароматні медові коржі з ніжним кремом.</p>
+                </div>
+            </article>
+
+            <article class="card baking">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSHAQMpRtk9uIj3cN4Xz3XFmoyferKoadEl6YeUZi9W5w&s=10" alt="Пиріг із вишнею">
+                <div class="card-content">
+                    <span class="category">Пиріг</span>
+                    <h3>Пиріг із вишнею</h3>
+                    <p>Розсипчасте тісто та соковита кисло-солодка начинка.</p>
+                </div>
+            </article>
+
+        </section>
+
+    </main>
+
+</div>
+
+</body>
+</html>

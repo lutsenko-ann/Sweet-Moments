@@ -1,0 +1,358 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 25px;
+    font-family: Arial, sans-serif;
+    color: #49372e;
+    background-color: #f8f4ef;
+}
+
+.page {
+    max-width: 1350px;
+    margin: 0 auto;
+}
+
+.header {
+    text-align: center;
+    padding: 20px 10px 35px;
+}
+
+.logo {
+    font-family: Georgia, serif;
+    font-size: 25px;
+    font-weight: bold;
+    letter-spacing: 2px;
+    color: #805b43;
+    text-transform: uppercase;
+}
+
+.logo span {
+    color: #bd795e;
+}
+
+.subtitle {
+    margin: 8px 0 25px;
+    color: #a28a78;
+    font-size: 12px;
+    letter-spacing: 2px;
+}
+
+.header h1 {
+    margin: 0;
+    font-family: Georgia, serif;
+    font-size: 38px;
+    font-weight: normal;
+    color: #49372e;
+}
+
+.description {
+    margin-top: 12px;
+    color: #987f6c;
+    font-size: 14px;
+}
+
+input[type="radio"] {
+    display: none;
+}
+
+.content {
+    display: grid;
+    grid-template-columns: 230px minmax(0, 1fr);
+    gap: 25px;
+    align-items: start;
+}
+
+.sidebar {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.filter-section {
+    padding: 20px;
+    background-color: #fffdf9;
+    border: 1px solid #eee3d8;
+    border-radius: 16px;
+}
+
+.filter-section h2 {
+    margin: 0 0 18px;
+    font-family: Georgia, serif;
+    font-size: 20px;
+    font-weight: normal;
+}
+
+.filter-buttons {
+    display: flex;
+    flex-direction: column;
+    gap: 9px;
+}
+
+.filter-buttons label {
+    padding: 11px 13px;
+    background-color: #f6eee6;
+    border-radius: 9px;
+    font-size: 14px;
+    cursor: pointer;
+    transition: background-color 0.2s ease,
+                color 0.2s ease;
+}
+
+.filter-buttons label:hover {
+    background-color: #ead8c8;
+}
+
+.calories-filter {
+    display: none;
+}
+
+.calories-filter p {
+    margin: 0;
+    color: #987f6c;
+    font-size: 13px;
+}
+
+.range-values {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 18px;
+    font-size: 13px;
+    color: #805b43;
+}
+
+.range {
+    position: relative;
+    height: 4px;
+    margin: 13px 5px 20px;
+    background-color: #ead8c8;
+    border-radius: 10px;
+}
+
+.range-dot {
+    position: absolute;
+    top: 50%;
+    width: 13px;
+    height: 13px;
+    transform: translateY(-50%);
+    border: 2px solid #fffdf9;
+    border-radius: 50%;
+    background-color: #b87950;
+}
+
+.range-dot.first {
+    left: 0;
+}
+
+.range-dot.last {
+    right: 0;
+}
+
+.recipe-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 20px;
+}
+
+.card {
+    overflow: hidden;
+    background-color: #fffdf9;
+    border: 1px solid #eee3d8;
+    border-radius: 15px;
+    transition: transform 0.2s ease,
+                box-shadow 0.2s ease;
+}
+
+.card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 7px 18px rgba(93, 65, 45, 0.10);
+}
+
+.card img {
+    display: block;
+    width: 100%;
+    height: 190px;
+    object-fit: cover;
+}
+
+.card-content {
+    padding: 16px;
+}
+
+.category {
+    display: inline-block;
+    margin-bottom: 9px;
+    padding: 5px 9px;
+    color: #98684e;
+    background-color: #f3e5d9;
+    border-radius: 20px;
+    font-size: 11px;
+}
+
+.card h3 {
+    margin: 0 0 9px;
+    font-family: Georgia, serif;
+    font-size: 20px;
+    font-weight: normal;
+    color: #49372e;
+}
+
+.card-content p {
+    margin: 0;
+    color: #917e70;
+    font-size: 13px;
+    line-height: 1.5;
+}
+
+#cakes:checked ~ .content .card:not(.cakes),
+#portions:checked ~ .content .card:not(.portions),
+#chocolate:checked ~ .content .card:not(.chocolate),
+#baking:checked ~ .content .card:not(.baking) {
+    display: none;
+}
+
+#all:checked ~ .content label[for="all"],
+#cakes:checked ~ .content label[for="cakes"],
+#portions:checked ~ .content label[for="portions"],
+#chocolate:checked ~ .content label[for="chocolate"],
+#baking:checked ~ .content label[for="baking"] {
+    color: #ffffff;
+    background-color: #a66e4e;
+}
+
+@media screen and (min-width: 730px) and (max-width: 1200px) {
+
+    body {
+        padding: 20px;
+    }
+
+    .content {
+        grid-template-columns: 200px minmax(0, 1fr);
+        gap: 18px;
+    }
+
+    .recipe-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 15px;
+    }
+
+    .card img {
+        height: 170px;
+    }
+
+    .header h1 {
+        font-size: 32px;
+    }
+
+    .filter-section {
+        padding: 15px;
+    }
+
+}
+
+@media screen and (min-width: 375px) and (max-width: 729px) {
+
+    body {
+        padding: 12px;
+    }
+
+    .header {
+        padding: 15px 5px 25px;
+    }
+
+    .logo {
+        font-size: 21px;
+    }
+
+    .header h1 {
+        font-size: 27px;
+    }
+
+    .subtitle {
+        font-size: 10px;
+    }
+
+    .description {
+        font-size: 12px;
+        line-height: 1.5;
+    }
+
+    .content {
+        grid-template-columns: 1fr;
+        gap: 15px;
+    }
+
+    .sidebar {
+        gap: 12px;
+    }
+
+    .filter-section {
+        padding: 15px;
+    }
+
+    .filter-section h2 {
+        font-size: 18px;
+        margin-bottom: 12px;
+    }
+
+    .filter-buttons {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 8px;
+    }
+
+    .filter-buttons label {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        min-height: 40px;
+        padding: 8px;
+        text-align: center;
+        font-size: 12px;
+    }
+
+    .sidebar-note {
+        display: none;
+    }
+
+    .recipe-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 10px;
+    }
+
+    .card {
+        border-radius: 12px;
+    }
+
+    .card img {
+        height: 125px;
+    }
+
+    .card-content {
+        padding: 10px;
+    }
+
+    .category {
+        padding: 4px 6px;
+        font-size: 9px;
+    }
+
+    .card h3 {
+        font-size: 16px;
+    }
+
+    .card-content p {
+        font-size: 11px;
+    }
+
+}
+
+@media screen and (min-width: 1201px) {
+
+    .calories-filter {
+        display: block;
+    }
+
+}
