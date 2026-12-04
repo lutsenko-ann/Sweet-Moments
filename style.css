@@ -229,32 +229,11 @@ input[type="radio"] {
     }
 
     .content {
-        display: flex;
-        flex-direction: column;
-        gap: 18px;
-    }
-
-    .sidebar {
-        width: 100%;
-    }
-    
-    .filter-section .filter-buttons {
-        display: grid;
-        grid-template-columns: repeat(3, minmax(0, 1fr));
-        gap: 8px;
-    }
-    
-    .filter-section .filter-buttons label {
-        display: flex;
-        align-items: center;
-        justify-content: center;
-        min-height: 40px;
-        padding: 8px;
-        text-align: center;
+        grid-template-columns: 1fr;
+        gap: 20px;
     }
 
     .recipe-grid {
-        width: 100%;
         grid-template-columns: repeat(3, minmax(0, 1fr));
         gap: 15px;
     }
@@ -269,6 +248,21 @@ input[type="radio"] {
 
     .filter-section {
         padding: 15px;
+    }
+
+    .filter-section .filter-buttons {
+        display: grid;
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: 8px;
+    }
+
+    .filter-section .filter-buttons label {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        min-height: 40px;
+        padding: 8px;
+        text-align: center;
     }
 
 }
