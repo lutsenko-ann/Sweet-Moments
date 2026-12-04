@@ -237,6 +237,21 @@ input[type="radio"] {
     .sidebar {
         width: 100%;
     }
+    
+    .filter-buttons {
+        display: grid;
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: 8px;
+    }
+    
+    .filter-buttons label {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        text-align: center;
+        min-height: 40px;
+        padding: 8px;
+    }
 
     .recipe-grid {
         width: 100%;
