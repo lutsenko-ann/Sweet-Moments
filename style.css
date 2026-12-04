@@ -229,15 +229,17 @@ input[type="radio"] {
     }
 
     .content {
-        grid-template-columns: 1fr;
+        display: flex;
+        flex-direction: column;
         gap: 18px;
     }
 
     .sidebar {
         width: 100%;
     }
-    
+
     .recipe-grid {
+        width: 100%;
         grid-template-columns: repeat(3, minmax(0, 1fr));
         gap: 15px;
     }
